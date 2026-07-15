@@ -85,6 +85,9 @@
                 </tbody>
             </table>
         </div>
+        <div class="card-body">
+            {{ $tickets->links() }}
+        </div>
     @endif
 </div>
 @endsection
