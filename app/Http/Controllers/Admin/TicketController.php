@@ -31,7 +31,7 @@ class TicketController extends Controller
             });
         }
 
-        $tickets = $query->latest()->get();
+        $tickets = $query->latest()->paginate(15)->withQueryString();
 
         return view('admin.tickets.index', compact('tickets'));
     }
